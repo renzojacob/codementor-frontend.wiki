@@ -2,7 +2,7 @@
 
 
 codementor-frontend/
-├─ public/‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎_Static assets served directly_ 
+├─ public/‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎_Static assets served directly_
 │   ├─ favicon.ico
 │   └─ robots.txt
 │
