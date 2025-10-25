@@ -1,0 +1,47 @@
+= Notes on Hybrid SPA/MPA Setup
+
+=== SPA vs MPA
+
+* **SPA** **pages**: inside src/pages/ + Vue Router handles routing.
+
+* **MPA** **pages**: can have separate HTML entry points in public/ or use Vite’s build.rollupOptions.input to create multiple entry points.
+
+=== Layouts
+
+* layouts/ + vite-plugin-vue-layouts makes it easy to wrap pages in different layouts (e.g., public vs admin dashboards).
+
+=== Composable + Utils
+
+* Keep reusable logic in composables/ (Vue Composition API) and pure helpers in utils/.
+
+=== Styles
+
+* Keep Tailwind entry in styles/main.css.
+
+* Add @tailwind base; @tailwind components; @tailwind utilities; there.
+
+* Split global styles or variables into separate files.
+
+=== Assets
+
+* Static assets like images/fonts/icons go in assets/.
+
+* Anything needed at build-time goes in src/assets/.
+
+=== Vite config for MPA
+Example snippet:
+
+  import { defineConfig } from 'vite'
+  import vue from '@vitejs/plugin-vue'
+  
+  export default defineConfig({
+    plugins: [vue()],
+    build: {
+      rollupOptions: {
+        input: {
+          main: 'index.html',
+          admin: 'admin.html'
+        }
+      }
+    }
+  })
